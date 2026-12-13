@@ -1,0 +1,16 @@
+@media(max-width:990px){
+body header nav{display:none}body header{padding-right:calc(4vw + 64px)}body #menu:not(.visible){visibility:visible}body header{height:90px}body .avatar{height:min(65%,57vw)}body .marquee{top:16%}body .role{top:43%}body .networks{flex-direction:column;align-items:flex-end;gap:14px}body .rail>div{flex-basis:55%}body .map strong{display:block}body .location{font-size:15px}
+}
+@media(max-width:740px),(pointer:coarse){
+body .row{grid-template-columns:1fr auto;gap:12px}body .row canvas{position:static;opacity:1;scale:1;transform:none;width:100%;grid-column:1/-1;grid-row:1;box-shadow:none}body .row sup{display:none}body .row span{grid-row:2}body .row div{grid-row:3}body .row b{grid-row:3}body .row:hover div{translate:0}
+}
+@media(max-width:740px){
+body #hero{height:max(780px,100svh)}body .marquee{top:12%}body .avatar{height:auto;width:min(79vw,42svh);top:calc(12% + 12vw);bottom:auto;mask-image:linear-gradient(black 76%,transparent 100%)}
+body .role{width:100%;top:auto;bottom:10%;left:0;display:grid;grid-template-columns:auto auto;justify-content:center;text-align:center;gap:10px;background:linear-gradient(transparent,#e6daf7 25%,#decff4);padding:42px 0 10px}body .role h1{grid-column:1/-1;font-size:clamp(23px,6.9vw,32px);margin-bottom:12px}body .role .star,.home .networks{display:none}
+body .role a{min-width:0;gap:6px;font-size:clamp(12px,3.25vw,15px);padding:0 3.7vw;min-height:47px}body .location{top:auto;bottom:3%;left:5%;font-size:12px;gap:6px;width:fit-content}body .location svg{width:30px;height:30px}body .location:after{left:23px;width:6px;height:6px;top:6px}body .down{bottom:3.5%;left:auto;right:5%;font-size:12px;gap:7px}
+body .two{left:8%;top:41%;width:8vw}body .one{right:6%;top:50%;width:12vw}body .three{top:29%;width:5vw}body .twinkle{right:9%;top:36%;font-size:10vw}body .orbit{width:105%;left:-4%;top:31%;height:19%}
+body .logo{gap:8px;font-size:15px}body .logo strong{font-size:28px}body .btn.quick{padding:0 12px;font-size:12px;min-height:38px;gap:4px}body #menu{width:39px;height:39px;top:20px;font-size:18px}body header{height:79px;gap:4px;padding-right:calc(4vw + 48px)}
+body .block,body .study{padding:64px 6vw}body .block h2{margin-bottom:34px}body .split,body .study,body .duo,body #contact .split{grid-template-columns:100%;gap:36px}body .study figure{position:static}body .rail>div{flex-basis:88%;padding:20px}body footer{flex-direction:column;height:auto;text-align:center;gap:15px;padding:35px 5vw}body .links{gap:15px;flex-wrap:wrap}body .photo{max-width:320px}body #intro{font-size:12vw}body .map button{margin:6px 10px 6px 0}
+}
+@media(min-width:741px) and (max-aspect-ratio:1/1){body #hero{height:92vw;min-height:760px}body .avatar{height:53vw}}
+@media(min-width:741px) and (min-aspect-ratio:19/10){body #hero{min-height:53vw}}

@@ -1,0 +1,6 @@
+@keyframes float{to{transform:translate(7px,-20px) rotate(12deg)}}@keyframes drift{to{transform:translateX(-1.8vw)}}@keyframes pulse{50%{opacity:.45}}@keyframes spin{50%{scale:.12 1}}@keyframes bob{50%{transform:translateY(5px)}}@keyframes up{from{transform:translateY(24px);opacity:.25}}
+#intro,.wipe{position:fixed;inset:0;background:#eae2f8;display:grid;place-content:center;font-size:7vw;letter-spacing:-.07em;z-index:30;transition:.46s;pointer-events:none}#intro button{position:absolute;right:5%;bottom:6%;font-size:16px;pointer-events:auto}.gone{transform:translateY(-100%);border-radius:0 0 50% 50%}.wipe{animation:up .22s}
+#drawer[open] a{animation:up .4s both}.dot{position:fixed;z-index:15;pointer-events:none;border:1px solid #9676be;width:24px;height:24px;border-radius:100%;translate:-50% -50%;display:grid;place-content:center;color:white;font-size:12px;transition:width .25s,height .25s}.dot:not(:empty){background:var(--accent);width:94px;height:94px}
+nav a,.networks a{background:linear-gradient(currentColor,currentColor) left bottom/0 1px no-repeat}nav a:hover,.networks a:hover{background-size:100% 1px}.btn:active{scale:.96}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.plain *{animation:none!important;transition:none!important}
